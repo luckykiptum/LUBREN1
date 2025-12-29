@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* ---------- Thermal Receipt Style ---------- */
+    #receiptPopup {
+      display: none;
+      position: fixed;
+      top: 5%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 300px;
+      background: #fff;
+      padding: 10px;
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      color: #000;
+      border: 1px dashed #000;
+      z-index: 1000;
+    }
+
+    #receiptPopup h2 {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 0;
+      margin-bottom: 5px;
+    }
+
+    .receipt-center {
+      text-align: center;
+    }
+
+    .receipt-line {
+      border-top: 1px dashed #000;
+      margin: 6px 0;
+    }
+
+    #receiptPopup table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    #receiptPopup th,
+    #receiptPopup td {
+      text-align: left;
+      padding: 2px 0;
+    }
+
+    .receipt-total {
+      font-weight: bold;
+      text-align: right;
+      margin-top: 6px;
+      font-size: 13px;
+    }
+
+    .receipt-footer {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    #receiptPopup button {
+      margin-top: 8px;
+      width: 100%;
+      padding: 6px;
+      border: none;
+      background: #000;
+      color: #fff;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    @media print {
+      button { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="inventory.html">Inventory</a>
+  <a href="checkout.html" class="active">Checkout</a>
+  <a href="sales.html">Sales</a>
+  <a href="records.html">Records</a>
+</nav>
+
+<h1>Checkout</h1>
+
+<form id="checkoutForm">
+  <label>Customer Name:
+    <input type="text" id="customerName" placeholder="Enter customer name" required>
+  </label>
+  <br><br>
+
+  <label>Product:
+    <input type="text" id="productInput" list="productsList" placeholder="Select product">
+    <datalist id="productsList"></datalist>
+  </label>
+  <br><br>
+
+  <p>Price: KES <span id="productPrice">0.00</span></p>
+  <p>Available Quantity: <span id="availableQty">0</span></p>
+
+  <label>Quantity to Sell:
+    <input type="number" id="sellQty" min="0.5">
+  </label>
+  <br><br>
+
+  <button type="button" id="addToCartBtn">Add to Cart</button>
+  <br><br>
+
+  <h2>Cart</h2>
+  <div id="cartContainer"></div>
+  <p><strong>Total: KES <span id="totalAmount">0.00</span></strong></p>
+  <br>
+
+  <button type="submit">Complete Sale</button>
+</form>
+
+<!-- Receipt -->
+<div id="receiptPopup">
+  <div class="receipt-center">
+    <h2>LUBREN ENTERPRISES</h2>
+    <p>P.O Box 00100</p>
+    <p>Tel: +254 742803990</p>
+  </div>
+
+  <div class="receipt-line"></div>
+
+  <p>Customer: <span id="receiptCustomer"></span></p>
+  <p>Date: <span id="receiptDate"></span></p>
+
+  <div class="receipt-line"></div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Qty</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody id="receiptItems"></tbody>
+  </table>
+
+  <div class="receipt-line"></div>
+
+  <p class="receipt-total">
+    TOTAL: KES <span id="receiptTotal"></span>
+  </p>
+
+  <div class="receipt-line"></div>
+
+  <div class="receipt-footer">
+    <p>THANK YOU!</p>
+
+  </div>
+
+  <button id="printReceiptBtn">PRINT RECEIPT</button>
+  <button id="closeReceiptBtn">CLOSE</button>
+</div>
+
+<script src="checkout.js"></script>
+</body>
+</html> 

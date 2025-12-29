@@ -1,0 +1,761 @@
+{
+  "inventory": [
+    {
+      "id": 1,
+      "name": "Fertilize5",
+      "price": 20,
+      "quantity": 37,
+      "cost": 0
+    },
+    {
+      "id": 2,
+      "name": "Seeds",
+      "price": 5,
+      "quantity": 71,
+      "cost": 0
+    },
+    {
+      "id": 3,
+      "name": "lucky",
+      "price": 1000,
+      "quantity": 0,
+      "cost": 0
+    },
+    {
+      "id": 4,
+      "name": "uuuu",
+      "price": 50,
+      "quantity": 0,
+      "cost": 0
+    },
+    {
+      "id": 1765697323300,
+      "name": "dip",
+      "price": 160,
+      "quantity": 7,
+      "cost": 0
+    },
+    {
+      "id": 1765699838770,
+      "name": "maize",
+      "price": 250,
+      "quantity": 10,
+      "cost": 0
+    },
+    {
+      "id": 1765701087742,
+      "name": "Lucky",
+      "price": 140,
+      "quantity": 50,
+      "cost": 0
+    },
+    {
+      "id": 1765701747401,
+      "name": "yo",
+      "price": 77,
+      "quantity": 33.5,
+      "cost": 0
+    },
+    {
+      "id": 1765706347401,
+      "name": "yy",
+      "price": 60,
+      "quantity": 0,
+      "cost": 0
+    },
+    {
+      "id": 1765709905712,
+      "name": "roll",
+      "price": 30,
+      "quantity": 500,
+      "cost": 0
+    },
+    {
+      "id": 1765710132922,
+      "name": "ttt",
+      "price": 400,
+      "quantity": 30,
+      "cost": 0
+    },
+    {
+      "id": 1765710262581,
+      "name": "yyo",
+      "price": 500,
+      "quantity": 6,
+      "cost": 0
+    },
+    {
+      "id": 1765711304144,
+      "name": "tyut",
+      "price": 499,
+      "cost": 399,
+      "quantity": 0
+    },
+    {
+      "id": 1765720056128,
+      "name": "DIT",
+      "price": 200,
+      "cost": 100,
+      "quantity": 10
+    }
+  ],
+  "sales": [
+    {
+      "product": "Fertilize5",
+      "quantity": 1,
+      "customer": "Unknown",
+      "soldAt": "..."
+    },
+    {
+      "product": "Seeds",
+      "quantity": 5,
+      "customer": "Lucky",
+      "soldAt": "2025-12-13T18:01:03.130Z"
+    },
+    {
+      "product": "lucky",
+      "quantity": 69,
+      "customer": "Kucjt",
+      "soldAt": "2025-12-13T18:24:04.599Z"
+    },
+    {
+      "customer": "Lucky",
+      "items": [
+        {
+          "productId": 1,
+          "name": "Fertilize5",
+          "price": 20,
+          "quantity": 5,
+          "cost": 0
+        },
+        {
+          "productId": 2,
+          "name": "Seeds",
+          "price": 5,
+          "quantity": 1,
+          "cost": 0
+        },
+        {
+          "productId": 3,
+          "name": "lucky",
+          "price": 1000,
+          "quantity": 1,
+          "cost": 0
+        },
+        {
+          "productId": 4,
+          "name": "uuuu",
+          "price": 50,
+          "quantity": 1,
+          "cost": 0
+        }
+      ],
+      "total": 1155,
+      "soldAt": "2025-12-14T03:45:20.803Z"
+    },
+    {
+      "customer": "eusila",
+      "items": [
+        {
+          "productId": 2,
+          "name": "Seeds",
+          "price": 5,
+          "quantity": 1,
+          "cost": 0
+        }
+      ],
+      "total": 5,
+      "soldAt": "2025-12-14T03:49:18.229Z"
+    },
+    {
+      "customer": "juo",
+      "items": [
+        {
+          "productId": 2,
+          "name": "Seeds",
+          "price": 5,
+          "quantity": 1,
+          "cost": 0
+        }
+      ],
+      "total": 5,
+      "soldAt": "2025-12-14T03:56:29.610Z"
+    },
+    {
+      "customer": "eusila",
+      "items": [
+        {
+          "productId": 2,
+          "quantity": 1,
+          "name": "Seeds",
+          "price": 5,
+          "cost": 0
+        },
+        {
+          "productId": 3,
+          "quantity": 1,
+          "name": "lucky",
+          "price": 1000,
+          "cost": 0
+        },
+        {
+          "productId": 4,
+          "quantity": 1,
+          "name": "uuuu",
+          "price": 50,
+          "cost": 0
+        }
+      ],
+      "total": 1055,
+      "soldAt": "2025-12-14T04:05:54.069Z"
+    },
+    {
+      "customer": "Brenda",
+      "items": [
+        {
+          "productId": 2,
+          "quantity": 1,
+          "name": "Seeds",
+          "price": 5,
+          "cost": 0
+        }
+      ],
+      "total": 5,
+      "soldAt": "2025-12-14T04:48:16.193Z"
+    },
+    {
+      "customer": "isack",
+      "items": [
+        {
+          "productId": 3,
+          "quantity": 10,
+          "name": "lucky",
+          "price": 1000,
+          "cost": 0
+        }
+      ],
+      "total": 10000,
+      "soldAt": "2025-12-14T04:49:33.146Z"
+    },
+    {
+      "customer": "isack",
+      "items": [
+        {
+          "product": "uuuu",
+          "quantity": 31,
+          "price": 50,
+          "cost": 0
+        },
+        {
+          "product": "lucky",
+          "quantity": 4,
+          "price": 1000,
+          "cost": 0
+        }
+      ],
+      "soldAt": "2025-12-14T05:17:20.323Z"
+    },
+    {
+      "customer": "isack",
+      "items": [
+        {
+          "product": "uuuu",
+          "quantity": 17,
+          "price": 50,
+          "cost": 0
+        }
+      ],
+      "soldAt": "2025-12-14T05:35:34.321Z"
+    },
+    {
+      "customer": "luu",
+      "items": [
+        {
+          "product": "lucky",
+          "quantity": 115,
+          "price": 1000,
+          "cost": 0
+        }
+      ],
+      "soldAt": "2025-12-14T07:11:22.659Z"
+    },
+    {
+      "customer": "88",
+      "items": [
+        {
+          "product": "uuuu",
+          "quantity": 1,
+          "price": 50,
+          "cost": 0
+        },
+        {
+          "product": "Seeds",
+          "quantity": 2,
+          "price": 5,
+          "cost": 0
+        }
+      ],
+      "soldAt": "2025-12-14T07:23:28.386Z"
+    },
+    {
+      "customer": "g",
+      "items": [
+        {
+          "product": "Fertilize5",
+          "quantity": 3,
+          "price": 20,
+          "cost": 0
+        },
+        {
+          "product": "Seeds",
+          "quantity": 1,
+          "price": 5,
+          "cost": 0
+        },
+        {
+          "product": "uuuu",
+          "quantity": 1,
+          "price": 50,
+          "cost": 0
+        }
+      ],
+      "soldAt": "2025-12-14T07:31:24.064Z"
+    },
+    {
+      "customer": "Hillary",
+      "items": [
+        {
+          "product": "maize",
+          "quantity": 20,
+          "price": 250,
+          "cost": 0
+        }
+      ],
+      "soldAt": "2025-12-14T08:20:32.699Z"
+    },
+    {
+      "id": 1765703885747,
+      "customer": "ff",
+      "items": [
+        {
+          "product": "yo",
+          "quantity": 23.5,
+          "price": 77,
+          "total": 1809.5,
+          "profit": null,
+          "cost": 0
+        },
+        {
+          "product": "uuuu",
+          "quantity": 1,
+          "price": 50,
+          "total": 50,
+          "profit": null,
+          "cost": 0
+        }
+      ],
+      "total": 1859.5,
+      "profit": null,
+      "soldAt": "2025-12-14T09:18:05.747Z"
+    },
+    {
+      "id": 1765706280136,
+      "customer": "6677",
+      "items": [
+        {
+          "product": "dip",
+          "quantity": 10,
+          "price": 160,
+          "total": 1600,
+          "profit": null,
+          "cost": 0
+        }
+      ],
+      "total": 1600,
+      "profit": null,
+      "soldAt": "2025-12-14T09:58:00.136Z"
+    },
+    {
+      "id": 1765706376731,
+      "customer": "565",
+      "items": [
+        {
+          "product": "yy",
+          "quantity": 2,
+          "price": 60,
+          "total": 120,
+          "profit": null,
+          "cost": 0
+        }
+      ],
+      "total": 120,
+      "profit": null,
+      "soldAt": "2025-12-14T09:59:36.731Z"
+    },
+    {
+      "id": 1765707978307,
+      "customer": "uuu",
+      "items": [
+        {
+          "product": "yy",
+          "quantity": 5,
+          "price": 60,
+          "total": 300,
+          "profit": null,
+          "cost": 0
+        }
+      ],
+      "total": 300,
+      "profit": null,
+      "soldAt": "2025-12-14T10:26:18.307Z"
+    },
+    {
+      "id": 1765709299277,
+      "customer": "lucky",
+      "items": [
+        {
+          "product": "yy",
+          "quantity": 3,
+          "price": 60,
+          "total": 180,
+          "profit": null,
+          "cost": 0
+        }
+      ],
+      "total": 180,
+      "profit": null,
+      "soldAt": "2025-12-14T10:48:19.277Z"
+    },
+    {
+      "id": 1765709589516,
+      "customer": "lucky",
+      "items": [
+        {
+          "product": "yo",
+          "quantity": 1,
+          "price": 77,
+          "total": 77,
+          "profit": null,
+          "cost": 0
+        }
+      ],
+      "total": 77,
+      "profit": null,
+      "soldAt": "2025-12-14T10:53:09.516Z"
+    },
+    {
+      "id": 1765709600845,
+      "customer": "lucky",
+      "items": [
+        {
+          "product": "yo",
+          "quantity": 1,
+          "price": 77,
+          "total": 77,
+          "profit": null,
+          "cost": 0
+        }
+      ],
+      "total": 77,
+      "profit": null,
+      "soldAt": "2025-12-14T10:53:20.845Z"
+    },
+    {
+      "id": 1765709849652,
+      "customer": "lucky",
+      "items": [
+        {
+          "product": "yo",
+          "quantity": 1,
+          "price": 77,
+          "total": 77,
+          "profit": null,
+          "cost": 0
+        }
+      ],
+      "total": 77,
+      "profit": null,
+      "soldAt": "2025-12-14T10:57:29.652Z"
+    },
+    {
+      "id": 1765710303346,
+      "customer": "uuu",
+      "items": [
+        {
+          "product": "yyo",
+          "quantity": 10,
+          "price": 500,
+          "total": 5000,
+          "profit": null,
+          "cost": 0
+        }
+      ],
+      "total": 5000,
+      "profit": null,
+      "soldAt": "2025-12-14T11:05:03.346Z"
+    },
+    {
+      "id": 1765711338201,
+      "customer": "6009",
+      "items": [
+        {
+          "product": "tyut",
+          "quantity": 2,
+          "price": 499,
+          "cost": 399,
+          "total": 998,
+          "profit": 200
+        }
+      ],
+      "total": 998,
+      "profit": 200,
+      "soldAt": "2025-12-14T11:22:18.201Z"
+    },
+    {
+      "id": 1765711705008,
+      "customer": "uyuy",
+      "items": [
+        {
+          "product": "tyut",
+          "quantity": 1,
+          "price": 499,
+          "cost": 399,
+          "total": 499,
+          "profit": 100
+        }
+      ],
+      "total": 499,
+      "profit": 100,
+      "soldAt": "2025-12-14T11:28:25.008Z"
+    },
+    {
+      "id": 1765711887280,
+      "customer": "jjs",
+      "items": [
+        {
+          "product": "tyut",
+          "quantity": 1,
+          "price": 499,
+          "cost": 399,
+          "total": 499,
+          "profit": 100
+        }
+      ],
+      "total": 499,
+      "profit": 100,
+      "soldAt": "2025-12-14T11:31:27.280Z"
+    },
+    {
+      "id": 1765714476902,
+      "customer": "lucky",
+      "items": [
+        {
+          "product": "tyut",
+          "quantity": 1,
+          "price": 499,
+          "cost": 399,
+          "total": 499,
+          "profit": 100
+        }
+      ],
+      "total": 499,
+      "profit": 100,
+      "soldAt": "2025-12-14T12:14:36.902Z"
+    },
+    {
+      "id": 1765714856147,
+      "customer": "lucky",
+      "items": [
+        {
+          "product": "yyo",
+          "quantity": 10,
+          "price": 500,
+          "cost": 0,
+          "total": 5000,
+          "profit": 5000
+        }
+      ],
+      "total": 5000,
+      "profit": 5000,
+      "soldAt": "2025-12-14T12:20:56.147Z"
+    },
+    {
+      "id": 1765715031532,
+      "customer": "kk",
+      "items": [
+        {
+          "product": "yyo",
+          "quantity": 2,
+          "price": 500,
+          "cost": 0,
+          "total": 1000,
+          "profit": 1000
+        }
+      ],
+      "total": 1000,
+      "profit": 1000,
+      "soldAt": "2025-12-14T12:23:51.532Z"
+    },
+    {
+      "id": 1765715176784,
+      "customer": "ff",
+      "items": [
+        {
+          "product": "yyo",
+          "quantity": 2,
+          "price": 500,
+          "cost": 0,
+          "total": 1000,
+          "profit": 1000
+        }
+      ],
+      "total": 1000,
+      "profit": 1000,
+      "soldAt": "2025-12-14T12:26:16.784Z"
+    },
+    {
+      "id": 1765716023394,
+      "customer": "jaja",
+      "items": [
+        {
+          "product": "yyo",
+          "quantity": 1,
+          "price": 500,
+          "cost": 0,
+          "total": 500,
+          "profit": 500
+        }
+      ],
+      "total": 500,
+      "profit": 500,
+      "soldAt": "2025-12-14T12:40:23.394Z"
+    },
+    {
+      "id": 1765716396827,
+      "customer": "j",
+      "items": [
+        {
+          "product": "Seeds",
+          "quantity": 6,
+          "price": 5,
+          "cost": 0,
+          "total": 30,
+          "profit": 30
+        }
+      ],
+      "total": 30,
+      "profit": 30,
+      "soldAt": "2025-12-14T12:46:36.827Z"
+    },
+    {
+      "id": 1765716573032,
+      "customer": "nn",
+      "items": [
+        {
+          "product": "dip",
+          "quantity": 3,
+          "price": 160,
+          "cost": 0,
+          "total": 480,
+          "profit": 480
+        },
+        {
+          "product": "Seeds",
+          "quantity": 10,
+          "price": 5,
+          "cost": 0,
+          "total": 50,
+          "profit": 50
+        }
+      ],
+      "total": 530,
+      "profit": 530,
+      "soldAt": "2025-12-14T12:49:33.032Z"
+    },
+    {
+      "id": 1765716919681,
+      "customer": "DD",
+      "items": [
+        {
+          "product": "yyo",
+          "quantity": 3,
+          "price": 500,
+          "cost": 0,
+          "total": 1500,
+          "profit": 1500
+        }
+      ],
+      "total": 1500,
+      "profit": 1500,
+      "soldAt": "2025-12-14T12:55:19.681Z"
+    },
+    {
+      "id": 1765717220267,
+      "customer": "JJ",
+      "items": [
+        {
+          "product": "yyo",
+          "quantity": 2,
+          "price": 500,
+          "cost": 0,
+          "total": 1000,
+          "profit": 1000
+        }
+      ],
+      "total": 1000,
+      "profit": 1000,
+      "soldAt": "2025-12-14T13:00:20.267Z"
+    },
+    {
+      "id": 1765718088227,
+      "customer": "njjj",
+      "items": [
+        {
+          "product": "yyo",
+          "quantity": 20,
+          "price": 500,
+          "cost": 0,
+          "total": 10000,
+          "profit": 10000
+        }
+      ],
+      "total": 10000,
+      "profit": 10000,
+      "soldAt": "2025-12-14T13:14:48.227Z"
+    },
+    {
+      "id": 1765718270010,
+      "customer": "888",
+      "items": [
+        {
+          "product": "yyo",
+          "quantity": 4,
+          "price": 500,
+          "cost": 0,
+          "total": 2000,
+          "profit": 2000
+        }
+      ],
+      "total": 2000,
+      "profit": 2000,
+      "soldAt": "2025-12-14T13:17:50.010Z"
+    },
+    {
+      "id": 1765720096545,
+      "customer": "KIO",
+      "items": [
+        {
+          "product": "DIT",
+          "quantity": 2,
+          "price": 200,
+          "cost": 100,
+          "total": 400,
+          "profit": 200
+        }
+      ],
+      "total": 400,
+      "profit": 200,
+      "soldAt": "2025-12-14T13:48:16.545Z"
+    }
+  ]
+}

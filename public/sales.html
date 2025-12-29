@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sales Report</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/inventory.html">Inventory</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="sales.html" class="active">Sales</a>
+
+        <a href="records.html">Records</a>
+      </nav>
+      
+  <h1>Sales Report</h1>
+
+  <!-- DATE PICKER -->
+  <div class="search-box">
+    <label>
+      Select Date:
+      <input type="date" id="datePicker" />
+    </label>
+  </div>
+
+  <!-- CUSTOMER SEARCH -->
+  <div class="search-box">
+    <label>
+      Search Customer:
+      <input type="text" id="customerSearchInput" placeholder="Enter customer name" />
+      <button id="searchBtn">Search</button>
+      <button id="resetBtn">Reset</button>
+    </label>
+  </div>
+
+  <!-- SALES LIST -->
+  <div id="salesContainer"></div>
+
+  <script src="sales.js"></script>
+</body>
+</html>

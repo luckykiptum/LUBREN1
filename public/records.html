@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Records</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="inventory.html">Inventory</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="sales.html">Sales</a>
+        <a href="records.html" class="active">Records</a>
+    </nav>
+
+    <h1>Sales Records</h1>
+
+    <!-- Filter Section -->
+    <div>
+        <label for="fromDate">From: </label>
+        <input type="date" id="fromDate">
+        <label for="toDate">To: </label>
+        <input type="date" id="toDate">
+        <button id="applyFilterBtn">Apply Filter</button>
+    </div>
+
+    <!-- Profit Totals -->
+    <div>
+        <h2>Sales</h2>
+        <p>Daily: <span id="dailyTotal">0.00</span> KES</p>
+        <p>Weekly: <span id="weeklyTotal">0.00</span> KES</p>
+        <p>Monthly: <span id="monthlyTotal">0.00</span> KES</p>
+    </div>
+
+    <!-- Chart Containers -->
+    <div class="charts-container">
+        <div class="chart-wrapper">
+            <canvas id="dailyProfitChart"></canvas>
+        </div>
+        <div class="chart-wrapper">
+            <canvas id="weeklyProfitChart"></canvas>
+        </div>
+        <div class="chart-wrapper">
+            <canvas id="monthlyProfitChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Sales Table -->
+    <h2>Sales Details</h2>
+    <table class="sales-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Customer</th>
+                <th>Items Sold</th>
+                <th>Total Amount</th>
+                <th>Profit</th>
+            </tr>
+        </thead>
+        <tbody id="salesData">
+            <!-- Sales data rows will be populated here -->
+        </tbody>
+    </table>
+
+    <script src="records.js"></script>
+</body>
+</html>

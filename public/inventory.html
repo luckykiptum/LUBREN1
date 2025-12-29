@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Inventory Management</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/inventory.html" class="active">Inventory</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="sales.html">Sales</a>
+    <a href="records.html">Records</a>
+  </nav>
+  
+
+  <h1>Inventory Management</h1>
+
+  <!-- ADD PRODUCT FORM -->
+  <h2>Add Product</h2>
+  <form id="addForm">
+    <input type="text" id="name" placeholder="Product name" required />
+    <input type="number" id="price" placeholder="Selling price" required />
+    <input type="number" id="costPrice" placeholder="Cost price" required />
+    <input type="number" id="quantity" placeholder="Quantity" required />
+    <button type="submit">Add</button>
+  </form>
+
+  <!-- INVENTORY TABLE -->
+  <h2>Inventory List</h2>
+  <table id="inventoryTable">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Cost</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="inventory.js"></script>
+</body>
+</html>      
